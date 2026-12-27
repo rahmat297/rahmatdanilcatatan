@@ -1,6 +1,6 @@
 # rahmatdanilcatatan
 
-Skill Claude: foto catatan jualan jadi laporan Excel.
+Skill Claude: foto catatan jualan jadi laporan Excel, dengan rekap per hari, minggu, bulan, dan tahun. Kirim semua foto catatanmu.
 
 ## Cara pakai (bisa akun gratis, ada batas pemakaian)
 1. Klik file `rahmatdanilcatatan.zip` di atas, lalu klik **Download raw file**.
